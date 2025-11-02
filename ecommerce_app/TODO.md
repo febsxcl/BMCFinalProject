@@ -1,0 +1,4 @@
+- [x] Edit signup_screen.dart: Add _nameController, use it for name field, keep _emailController for email field. Dispose it. Add Scaffold backgroundColor const Color(0xFF4B6B1C), change SnackBar backgroundColors to const Color(0xFF4B6B1C), make all Text widgets bold (including labels via labelStyle).
+- [x] Edit main.dart: Change AppBar backgroundColor to const Color(0xFF4B6B1C), make Text widgets bold.
+- [x] Edit login_screen.dart: Change Scaffold backgroundColor to const Color(0xFF4B6B1C), change SnackBar backgroundColors to const Color(0xFF4B6B1C), make all Text widgets bold (including labels via labelStyle).
+- [x] Edit home_screen.dart: Make Text widgets bold.
